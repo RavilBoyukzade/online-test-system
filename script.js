@@ -1,6 +1,6 @@
 // ВСТАВЬТЕ свои значения (Project Settings → API). anon/publishable ключ публичный, это нормально.
-const SUPABASE_URL = 'https://YOUR_PROJECT.supabase.co';
-const SUPABASE_KEY = 'YOUR_ANON_KEY';
+const SUPABASE_URL = 'https://wczrfzfvxjuwnrznzfpy.supabase.co';
+const SUPABASE_KEY = 'YOUR_ANON_KEYeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndjenJmemZ2eGp1d25yem56ZnB5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyMjI2ODAsImV4cCI6MjExMjc5ODY4MH0.HRyuaOY90LbGr0FYwCF1ApFR-PvjFHf2BX0U-LMCXkc';
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 const app = document.getElementById('app');
 const $ = id => document.getElementById(id);
